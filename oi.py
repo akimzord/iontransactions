@@ -1,21 +1,3 @@
-#!/usr/bin/env python3
-"""
-Plano B sem API: controla a janela do VSPhone no próprio PC.
-
-Use quando o celular na nuvem foi cedido por outra conta e você não tem
-AK/SK nem o dispositivo na sua conta. O Python clica nas posições fixas dos
-botões dentro da janela do VSPhone e tira screenshot local só para detectar
-mudança de cena — sem mandar print para IA nenhuma.
-
-Instalar:  pip install pyautogui pygetwindow pillow
-Testar:    python local_window.py sword            (dry-run, não clica)
-           python local_window.py sword --execute  (clica de verdade)
-Loop:      python local_window.py loop --execute --confirm-supervised --minutes 10
-
-Deixe a janela do VSPhone visível, sem nada por cima, e não mexa no mouse
-durante o loop. Ctrl+C para.
-"""
-
 from __future__ import annotations
 
 import argparse
